@@ -80,8 +80,6 @@ python3 -m pip install pytest
 python3 -m pytest
 ```
 
-They also run on every push with GitHub Actions.
-
 ## Credits
 
 - [LiteX](https://github.com/enjoy-digital/litex): very powerful SoC generator.
