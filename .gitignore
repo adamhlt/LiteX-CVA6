@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Verilator build output
+verilator_work/
+verilator_results/
+obj_dir/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
