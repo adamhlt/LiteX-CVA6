@@ -1,2 +1,0 @@
-graft pythondata_cpu_cva6/system_verilog/
-global-exclude *.py[cod]

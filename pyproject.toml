@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pythondata-cpu-cva6"
+version = "0.0.post122"
+description = "CVA6 SystemVerilog sources patched for the LiteX SoC generator"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{ name = "Adam Henault" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Source = "https://github.com/adamhlt/LiteX-CVA6"
+Upstream = "https://github.com/openhwgroup/cva6"
+
+[tool.setuptools]
+include-package-data = true
+zip-safe = false
+
+[tool.setuptools.packages.find]
+include = ["pythondata_cpu_cva6*"]
+
+[tool.setuptools.package-data]
+pythondata_cpu_cva6 = ["system_verilog/**"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
